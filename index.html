@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pinoy Feast Vlog</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23ff8c42' width='100' height='100' rx='20'/><text x='50' y='70' font-size='60' font-weight='bold' text-anchor='middle' fill='%23fff'>🍖</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="48" height="48">
+              <defs>
+                <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#ff8c42;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#ff4c4c;stop-opacity:1" />
+                </linearGradient>
+              </defs>
+              <circle cx="50" cy="50" r="45" fill="url(#logoGrad)" />
+              <text x="50" y="65" font-size="50" font-weight="bold" text-anchor="middle" fill="#fff">🍖</text>
+            </svg>
+          </div>
+          <div>
+            <p class="eyebrow">Pinoy Feast</p>
+            <h1>Food Vlog Platform</h1>
+          </div>
+        </div>
+        <nav class="page-nav" aria-label="Section navigation">
+          <a href="#hero">Home</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#vlogs">Vlogs</a>
+          <a href="about.html">About</a>
+          <div class="nav-search">
+            <input type="search" id="searchInput" placeholder="Search dishes..." />
+            <div class="filter-chips" id="filterButtons"></div>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="hero">
+          <div class="hero-copy glass-card">
+            <span class="section-label">Featured Dish</span>
+            <h2>Adobo Diaries</h2>
+            <p>
+              Discover the soul of Filipino comfort food through an immersive vlog
+              journey with savory Adobo, vibrant stories, and regional flavors.
+            </p>
+            <div class="hero-actions">
+              <a href="#vlogs" class="btn primary-btn">Watch the Vlog</a>
+              <a href="#gallery" class="btn secondary-btn">See Dishes</a>
+            </div>
+          </div>
+          <div class="hero-media glass-card">
+            <div class="media-badge">New vlog</div>
+            <div class="video-preview">
+              <img
+                src="https://images.unsplash.com/photo-1612874742554-68d57d77e99c?auto=format&fit=crop&w=900&q=80"
+                alt="Adobo dish preview"
+              />
+              <div class="video-overlay">
+                <span class="play-icon">▶</span>
+                <span>Watch trailer</span>
+              </div>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <strong>1.4M</strong>
+                <span>Views</span>
+              </div>
+              <div>
+                <strong>8.9/10</strong>
+                <span>Rating</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="featured-section" id="vlogs">
+          <div class="section-header">
+            <div>
+              <span class="section-label">Food Vlogs</span>
+              <h2>Featured Filipino Vlog Stories</h2>
+            </div>
+            <button class="text-btn" id="showAllVlogs">See all</button>
+          </div>
+
+          <div class="cards-grid" id="vlogCards"></div>
+        </section>
+
+        <section class="gallery-section" id="gallery">
+          <div class="section-header">
+            <div>
+              <span class="section-label">Gallery</span>
+              <h2>Discover Filipino Dishes</h2>
+            </div>
+            <div class="gallery-meta">Filter by category, popularity, or region</div>
+          </div>
+
+          <div class="gallery-grid" id="dishGallery"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Pinoy Feast Vlog</h4>
+            <p>Explore Filipino food culture with premium stories and recipes. Celebrating the heart of every Filipino table.</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#vlogs">Vlogs</a></li>
+              <li><a href="about.html">About</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Categories</h4>
+            <ul>
+              <li><a href="#gallery">Main Dishes</a></li>
+              <li><a href="#gallery">Street Food</a></li>
+              <li><a href="#gallery">Desserts & Snacks</a></li>
+              <li><a href="#gallery">Drinks</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: inquiry@pinoyfeast.com</p>
+            <p>Follow us on social media for the latest food stories and recipes!</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Pinoy Feast Vlog. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+
+    <div class="recipe-modal" id="recipeModal" aria-hidden="true">
+      <div class="recipe-panel" role="dialog" aria-modal="true" aria-labelledby="recipeTitle">
+        <button class="close-btn" id="closeRecipe" aria-label="Close recipe">×</button>
+        <div class="recipe-header">
+          <span class="section-label">Recipe</span>
+          <h2 id="recipeTitle">Recipe title</h2>
+          <p id="recipeDescription">Detailed recipe description and cooking inspiration.</p>
+        </div>
+        <div class="recipe-detail-grid">
+          <div>
+            <h3>Ingredients</h3>
+            <ul id="recipeIngredients"></ul>
+          </div>
+          <div>
+            <h3>Instructions</h3>
+            <ol id="recipeSteps"></ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

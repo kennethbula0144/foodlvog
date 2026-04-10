@@ -7,7 +7,7 @@ const vlogs = [
     category: 'Seafood',
     views: '1.1M',
     likes: 12900,
-    image: 'https://images.unsplash.com/photo-1546549037-4fe7a6075437?auto=format&fit=crop&w=900&q=80'
+    image: 'sin1.jpg'
   },
   {
     title: 'Ube Dessert Tour',
@@ -17,7 +17,7 @@ const vlogs = [
     category: 'Desserts',
     views: '870K',
     likes: 10750,
-    image: 'https://images.unsplash.com/photo-1599785209792-cbfa7922d1a4?auto=format&fit=crop&w=900&q=80'
+    image: 'ube.jpg'
   },
   {
     title: 'Kwek-Kwek & Street Food Finds',
@@ -27,7 +27,7 @@ const vlogs = [
     category: 'Street Food',
     views: '980K',
     likes: 14321,
-    image: 'https://images.unsplash.com/photo-1545156521-3d40edb1147c?auto=format&fit=crop&w=900&q=80'
+    image: 'kwek.webp'
   }
 ];
 
@@ -37,7 +37,7 @@ const dishes = [
     description: 'Chicken or pork cooked in soy sauce, vinegar, garlic, and spices.',
     category: 'Main Dishes',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80',
+    image: 'adobo.jpg',
     trending: true,
     recipe: {
       ingredients: [
@@ -66,7 +66,7 @@ const dishes = [
     description: 'Sour soup with tamarind, pork, and fresh vegetables.',
     category: 'Main Dishes',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1512058564366-c9e0c05b73d9?auto=format&fit=crop&w=900&q=80',
+    image: 'sinigang.jpg',
     trending: true,
     recipe: {
       ingredients: [
@@ -93,7 +93,7 @@ const dishes = [
     description: 'Whole roasted pig with crispy skin, popular during celebrations.',
     category: 'Main Dishes',
     region: 'Visayas',
-    image: 'https://images.unsplash.com/photo-1514516870925-2fde4a9a46a5?auto=format&fit=crop&w=900&q=80',
+    image: 'cebulechon.jpg',
     trending: true
   },
   {
@@ -101,7 +101,7 @@ const dishes = [
     description: 'Oxtail stew in rich peanut sauce, served with bagoong.',
     category: 'Main Dishes',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=80',
+    image: 'kare kare.jpg',
     trending: true
   },
   {
@@ -109,7 +109,7 @@ const dishes = [
     description: 'Beef shank soup with bone marrow and crisp greens.',
     category: 'Main Dishes',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80',
+    image: 'bulalo.jpg',
     trending: false
   },
   {
@@ -117,7 +117,7 @@ const dishes = [
     description: 'Ginger chicken soup with papaya and chili leaves.',
     category: 'Main Dishes',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1505059927986-7cfa86d34b56?auto=format&fit=crop&w=900&q=80',
+    image: 'tinola.jpg',
     trending: false
   },
   {
@@ -125,7 +125,7 @@ const dishes = [
     description: 'Grilled chicken intestines served on a stick.',
     category: 'Street Food',
     region: 'Metro Manila',
-    image: 'https://images.unsplash.com/photo-1605478309228-e039bf44e61a?auto=format&fit=crop&w=900&q=80',
+    image: 'isaw.jpg',
     trending: false
   },
   {
@@ -133,7 +133,7 @@ const dishes = [
     description: 'Orange batter-coated fried quail eggs with dipping sauce.',
     category: 'Street Food',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1600495524630-2f2d7fa28dc2?auto=format&fit=crop&w=900&q=80',
+    image: 'kwek.webp',
     trending: true
   },
   {
@@ -141,7 +141,7 @@ const dishes = [
     description: 'Crispy fried fish balls served with sweet and spicy sauce.',
     category: 'Street Food',
     region: 'Metro Manila',
-    image: 'https://images.unsplash.com/photo-1536530404973-03b84b90d5ba?auto=format&fit=crop&w=900&q=80',
+    image: 'fishb.webp',
     trending: false
   },
   {
@@ -149,7 +149,7 @@ const dishes = [
     description: 'Fertilized duck egg delicacy, famous for adventurous foodies.',
     category: 'Street Food',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1578321261839-40722b316467?auto=format&fit=crop&w=900&q=80',
+    image: 'batul.jpg',
     trending: false
   },
   {
@@ -157,7 +157,7 @@ const dishes = [
     description: 'Stir-fried noodles with chicken, vegetables, and savory sauce.',
     category: 'Noodles & Rice',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=900&q=80',
+    image: 'panton.jpg',
     trending: true,
     recipe: {
       ingredients: [
@@ -184,7 +184,7 @@ const dishes = [
     description: 'Rice noodles topped with shrimp sauce and flavorful garnishes.',
     category: 'Noodles & Rice',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1473093226795-af9932fe5856?auto=format&fit=crop&w=900&q=80',
+    image: 'palabuk.jpg',
     trending: false
   },
   {
@@ -192,7 +192,7 @@ const dishes = [
     description: 'Yellow-orange fried rice with garlic and rich spices.',
     category: 'Noodles & Rice',
     region: 'Visayas',
-    image: 'https://images.unsplash.com/photo-1562967916-eb82221dfb30?auto=format&fit=crop&w=900&q=80',
+    image: 'javarice.jpg',
     trending: false
   },
   {
@@ -200,7 +200,7 @@ const dishes = [
     description: 'Mixed dessert with ice, milk, beans, fruits, and ube.',
     category: 'Desserts & Snacks',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=900&q=80',
+    image: 'halo.jpg',
     trending: true,
     recipe: {
       ingredients: [
@@ -225,7 +225,7 @@ const dishes = [
     description: 'Creamy caramel custard dessert that melts in your mouth.',
     category: 'Desserts & Snacks',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1589307005910-4e1b0c9bbf85?auto=format&fit=crop&w=900&q=80',
+    image: 'lechef.jpg',
     trending: false,
     recipe: {
       ingredients: [
@@ -248,7 +248,7 @@ const dishes = [
     description: 'Rice cake baked with salted egg and cheese, perfect for fiestas.',
     category: 'Desserts & Snacks',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80',
+    image: 'bibingka.jpg',
     trending: false
   },
   {
@@ -256,7 +256,7 @@ const dishes = [
     description: 'Soft steamed rice cakes with a light, fluffy texture.',
     category: 'Desserts & Snacks',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1562967916-eb82221dfb30?auto=format&fit=crop&w=900&q=80',
+    image: 'puto.jpg',
     trending: false
   },
   {
@@ -264,7 +264,7 @@ const dishes = [
     description: 'Fresh coconut water served straight from the shell.',
     category: 'Drinks',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80',
+    image: 'bj.jpg',
     trending: false
   },
   {
@@ -272,7 +272,7 @@ const dishes = [
     description: 'Brown sugar drink with tapioca pearls and jelly.',
     category: 'Drinks',
     region: 'Luzon',
-    image: 'https://images.unsplash.com/photo-1505253211338-9d3ba3dc8d60?auto=format&fit=crop&w=900&q=80',
+    image: 'sg.jpg',
     trending: false
   }
 ];
